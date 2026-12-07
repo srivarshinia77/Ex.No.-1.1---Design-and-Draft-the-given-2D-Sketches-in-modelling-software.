@@ -13,36 +13,26 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
+1.Open Fusion 360 and create a new sketch.<br>
+<img width="289" height="456" alt="Screenshot 2026-10-23 214519" src="https://github.com/user-attachments/assets/d6320763-7d2a-4ab4-b69d-461ef1c44943" /> <br>
+2.Draw the left and right side circular holes with radius R10 mm and outer curved portions with radius R7 mm.<br>
+3.Position the side holes at 47 mm on both sides of the vertical centre line using the Dimension command.<br>
+4.Draw the bottom outer circular profile with radius R20 mm and create the inner hole with diameter 10 mm.<br>
+5.Apply the vertical dimensions 65 mm, 26 mm, and 24 mm as shown in the drawing.<br>
+6.Apply the remaining dimensions R20 mm, R10 mm, R7 mm, and R64 mm to their respective arcs and curves.<br>
+7.Use the Trim command to remove unwanted lines and arcs, ensuring the outer profile is properly closed.<br>
+8.Check the dimensions, symmetry, and alignment of all circular holes and curved profiles.<br>
+<img width="224" height="282" alt="Screenshot 2026-10-23 214530" src="https://github.com/user-attachments/assets/7941aad6-abe1-4049-9dfc-1c97878c43b9" /> <br>
+9.Finish the sketch and save the completed drawing in Fusion 360 <br>
+<img width="242" height="394" alt="Screenshot 2026-10-23 214541" src="https://github.com/user-attachments/assets/a8c3ddaf-47d3-4c4e-b952-fbd3ff426c2c" /> <br>
+10.Save the completed sketch using the Save command in Fusion 360.<br>
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="219" height="252" alt="Screenshot 2026-10-23 221310" src="https://github.com/user-attachments/assets/0842c992-6da1-464f-b2db-f2809993bf28" />
+
 
 ## OUTPUT
-
+<img width="1003" height="703" alt="Screenshot 2026-10-23 214823" src="https://github.com/user-attachments/assets/76fc16da-2631-4831-b459-42113fde94d9" />
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
